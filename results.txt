@@ -1,0 +1,7 @@
+Date & Time: 2026-04-16 22:29:12.353081
+Numbers: [1, 5, 7, 4, 2, 8, 6]
+Addition: 33
+Subtraction: -31
+Multiplication: 13440
+Division: 0.2
+------------------------------
